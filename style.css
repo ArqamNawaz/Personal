@@ -1,0 +1,98 @@
+body {
+background: url("image2.jpg") center / cover no-repeat fixed;
+margin: 0;
+padding: 10px;
+font-family: Verdana;
+
+}
+header {
+margin-left: 200px;
+}
+
+h1 {
+color: #f4b41a;
+font-size: 40px;
+text-align: left;
+}
+
+.nav a {
+display: block;
+width: 150px;
+height: 45px;
+background-color: black;
+color: white;
+text-align: center;
+font-weight: bold;
+text-decoration: none;
+padding-top: 20px;
+margin-bottom: 8px;
+}
+
+.nav a:hover {
+background-color: #f4b41a;
+color: black;
+}
+
+.nav {
+position: fixed;
+top: 10px;
+left: 0px;
+}
+
+.p1 {
+margin-left: 200px;
+margin-right: 40px;
+margin-top: 10px;
+text-align: left;
+}
+
+.p2 {
+margin-left: 200px;
+margin-right: 40px;
+margin-top: 40px;
+}
+
+.box {
+border: 2px solid #333333;
+background-color: #f2f2f2;
+color: black;
+padding: 20px;
+width: 600px;
+border-radius: 8px;
+margin: 20px 0px;
+}
+
+.content-box {
+background-color: #f2f2f2;
+color: #222222;
+border: 2px solid #333333;
+margin: 20px 0px;
+padding: 15px;
+border-radius: 8px;
+width: 600px;
+}
+.form {
+margin-left: 200px;
+margin-top: 30px;
+}
+
+img {
+border: 3px solid #f4b41a;
+margin-right: 15px;
+}
+
+table {
+border-collapse: collapse;
+width: 100%;
+}
+
+th, td {
+border: 1px solid #333333;
+padding: 8px;
+text-align: left;
+}
+
+footer {
+margin-left: 200px;
+margin-top: 40px;
+}
